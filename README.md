@@ -10,9 +10,9 @@ printed on the box of a human being.
 
 ## The label
 
-> WARNING: Promises to start Monday, buys a planner, writes in it twice, and by March it holds coffee better than plans.
+> WARNING: Promises to start Monday, buys a planner, writes in it twice, buys a new one in March, and writes in that one once.
 
-- 21 words, 118 characters — inside the 25-word / 180-character limits.
+- 24 words, 124 characters — inside the 25-word / 180-character limits.
 - One line of plain text, no formatting, no notes.
 
 ## Why this line
