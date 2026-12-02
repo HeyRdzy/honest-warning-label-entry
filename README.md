@@ -10,9 +10,9 @@ printed on the box of a human being.
 
 ## The label
 
-> WARNING: Promises to start Monday, buys a planner, writes in it twice, and by March it is a coaster.
+> WARNING: Promises to start Monday, buys a planner, writes in it twice, and by March it holds coffee better than plans.
 
-- 19 words, 100 characters — inside the 25-word / 180-character limits.
+- 21 words, 118 characters — inside the 25-word / 180-character limits.
 - One line of plain text, no formatting, no notes.
 
 ## Why this line
@@ -20,9 +20,10 @@ printed on the box of a human being.
 Everyone recognises themselves in it: the "I'll start Monday" promise, the
 planner bought as a substitute for starting, the two dutiful entries — and
 then the second reversal, which is concrete rather than conceptual: by March
-the planner has not merely been abandoned, it has been demoted to a coaster.
-The hope (an organised year) is built and then killed by a household object,
-and the strongest word — *coaster* — lands last.
+the planner has not failed, it has succeeded at the wrong job — it holds
+coffee better than plans. The hope (an organised year) is built and then
+reframed by a household object, and the strongest words — *better than plans* —
+land last.
 
 ## Run
 
